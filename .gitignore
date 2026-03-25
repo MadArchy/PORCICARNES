@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+screenshot/
+scripts/node_modules/
+fix.js
+fix2.js
+fix_granja.js
+fix_icons.js
+fix_html.js
+audit_deps.js
+download_fonts.js
